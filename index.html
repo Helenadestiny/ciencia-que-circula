@@ -19,7 +19,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <title>Ciência que Circula</title>
   <link rel="icon" href="media/icone.png" type="image/png">
-  <link rel="stylesheet" href="estilo.css?v=2">
+  <link rel="stylesheet" href="estilo.css?v=3">
   <script src="acervo.js" defer></script>
 </head>
 <body>
@@ -205,12 +205,31 @@
 
     <section id="participantes" class="equipe" aria-labelledby="titulo-equipe">
       <div class="largura secao" id="equipe">
-        <div class="secao-cabecalho">
+        <div class="secao-cabecalho equipe-cabecalho">
           <div>
             <p class="rotulo">Projeto de Extensão Caipora</p>
             <h2 id="titulo-equipe">Participantes</h2>
           </div>
-          <p>A participação na ação foi organizada em dois turnos, um para montar o espaço e outro para receber o público.</p>
+          <div class="equipe-acoes">
+            <p>A participação na ação foi organizada em dois turnos, um para montar o espaço e outro para receber o público.</p>
+            <details class="baixar-registros">
+              <summary class="botao">Baixar fotos dos turnos</summary>
+              <ul class="baixar-arquivos">
+                <li>
+                  <a href="media/fotos/equipe-montagem.webp" download="Ciencia-que-Circula-Montagem.webp">
+                    <strong>Foto da montagem</strong>
+                    <small>WEBP</small>
+                  </a>
+                </li>
+                <li>
+                  <a href="media/fotos/equipe-banner.webp" download="Ciencia-que-Circula-Apresentacao.webp">
+                    <strong>Foto da apresentação</strong>
+                    <small>WEBP</small>
+                  </a>
+                </li>
+              </ul>
+            </details>
+          </div>
         </div>
         <div class="turnos">
           <article class="turno">
@@ -221,8 +240,6 @@
               <p class="hora"><time datetime="07:30">7h30</time> às <time datetime="09:00">9h</time></p>
               <h3>Montagem</h3>
               <p>A equipe organizou as mesas, preparou os materiais e instalou o banner e os notebooks para a visitação.</p>
-              <a class="botao botao-pequeno botao-verde" href="media/fotos/equipe-montagem.webp"
-                download="Ciencia-que-Circula-Montagem.webp" aria-label="Baixar foto da montagem">Baixar foto</a>
             </div>
           </article>
           <article class="turno">
@@ -233,8 +250,6 @@
               <p class="hora"><time datetime="09:00">9h</time> às <time datetime="12:00">12h</time></p>
               <h3>Apresentação</h3>
               <p>A equipe recebeu os visitantes, apresentou a fitotipia e orientou a exploração do laboratório virtual.</p>
-              <a class="botao botao-pequeno botao-verde" href="media/fotos/equipe-banner.webp"
-                download="Ciencia-que-Circula-Apresentacao.webp" aria-label="Baixar foto da apresentação">Baixar foto</a>
             </div>
           </article>
         </div>

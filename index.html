@@ -128,12 +128,31 @@
             <a href="#video">Ver a galeria de vídeos</a>
           </div>
         </div>
-        <div class="filtros" role="group" aria-label="Filtrar fotos da galeria">
-          <button type="button" data-filtro="todas" aria-pressed="true">Todas</button>
-          <button type="button" data-filtro="Montagem" aria-pressed="false">Montagem</button>
-          <button type="button" data-filtro="Visitação" aria-pressed="false">Visitação</button>
-          <button type="button" data-filtro="Acervo" aria-pressed="false">Acervo</button>
-          <button type="button" data-filtro="Equipe" aria-pressed="false">Equipe</button>
+        <div class="galeria-acoes">
+          <div class="filtros" role="group" aria-label="Filtrar fotos da galeria">
+            <button type="button" data-filtro="todas" aria-pressed="true">Todas</button>
+            <button type="button" data-filtro="Montagem" aria-pressed="false">Montagem</button>
+            <button type="button" data-filtro="Visitação" aria-pressed="false">Visitação</button>
+            <button type="button" data-filtro="Acervo" aria-pressed="false">Acervo</button>
+            <button type="button" data-filtro="Equipe" aria-pressed="false">Equipe</button>
+          </div>
+          <details class="baixar-registros">
+            <summary class="botao botao-amarelo">Baixar fotos e entrevista</summary>
+            <ul class="baixar-arquivos">
+              <li>
+                <a href="media/downloads/fotos-da-mostra.zip" download="Ciencia-que-Circula-Fotos-da-Mostra.zip">
+                  <strong>Fotos da mostra</strong>
+                  <small>ZIP · 18 fotos</small>
+                </a>
+              </li>
+              <li>
+                <a href="media/video/professor-delton.mp4" download="Ciencia-que-Circula-Entrevista-Professor-Delton.mp4">
+                  <strong>Entrevista com o professor Delton</strong>
+                  <small>MP4 · 1 min 14 s</small>
+                </a>
+              </li>
+            </ul>
+          </details>
         </div>
         <p id="galeria-status" class="sr-only" aria-live="polite"></p>
         <div class="grade-fotos" id="fotos"></div>

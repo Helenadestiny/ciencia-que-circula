@@ -279,13 +279,14 @@ h3 { font-size: clamp(1.65rem, 2.65vw, 2.45rem); }
 .equipe { border-block: var(--contorno); background: var(--verde-claro); }
 .turnos { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.35rem; }
 .turno { border: var(--contorno); background: var(--papel-claro); box-shadow: 4px 4px 0 var(--tinta); }
-.turno a { display: block; }
+.turno > a { display: block; }
 .turno img { width: 100%; aspect-ratio: 16 / 9; height: auto; object-fit: cover; border-bottom: var(--contorno); }
 .foto-montagem { object-position: center 39%; }
 .foto-apresentacao { object-position: center 62%; }
 .turno-texto { padding: 1.1rem clamp(1rem, 2vw, 1.6rem) 1.35rem; }
 .hora { margin-bottom: .35rem; color: var(--terracota); font-size: 1rem; font-weight: 820; font-variant-numeric: tabular-nums; }
 .turno-texto h3 + p { max-width: 46ch; margin-top: .55rem; }
+.turno-texto .botao { min-height: 44px; margin-top: .85rem; }
 .nota-participacao { max-width: 78ch; margin-top: 1.4rem; padding: .1rem 0 .1rem .85rem; border-left: 2px solid var(--verde); color: var(--suave); }
 .nota-participacao a { font-weight: 700; }
 .identificacao { margin-top: clamp(2.65rem, 6vw, 5rem); }
